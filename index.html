@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' blob:; connect-src 'self' https://api.github.com; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#10121a">
+  <meta name="color-scheme" content="dark">
+  <meta name="apple-mobile-web-app-title" content="AnimeL">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>AnimeL Pocket</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="iconos/icono-192.png">
+  <link rel="apple-touch-icon" href="iconos/apple-180.png">
+  <link rel="stylesheet" href="pocket.css">
+</head>
+<body>
+  <header class="cabeza">
+    <img src="iconos/logo.png" alt="" width="42" height="31">
+    <h1>AnimeL</h1>
+    <button type="button" id="sync" class="sync" aria-live="polite"></button>
+  </header>
+  <main id="pantalla" tabindex="-1"></main>
+  <nav id="tabs" class="tabs" aria-label="Secciones"></nav>
+  <dialog id="hoja" class="hoja"></dialog>
+  <div id="aviso" class="aviso" role="status"></div>
+  <script src="nube.js"></script>
+  <script src="pocket.js"></script>
+</body>
+</html>
